@@ -1,4 +1,4 @@
-# 🩸 Blood Bank Management System
+#  Blood Bank Management System
 ### DBMS Semester Project — Python + Flask + SQLite + Real-Time Visualization
 ---
 
@@ -79,3 +79,7 @@ The simulation runs automatically, step by step!
 ____
 *Arthur Tauqeerkhan97*
 ____
+
+
+Thank You
+
