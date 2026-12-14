@@ -76,10 +76,3 @@ The simulation runs automatically, step by step!
 5. Click **Reset** to demo again
 
 ---
-____
-*Arthur Tauqeerkhan97*
-____
-
-
-Thank You
-
