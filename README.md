@@ -76,18 +76,3 @@ The simulation runs automatically, step by step!
 5. Click **Reset** to demo again
 
 ---
-
-this is tauqeer khan 
-
-now we 
-
-are 
-in 
-
-rthewhigre
-dgfehgtre
-fhgrhoufherupioghuiefhge
-erhjgurehgiuher
-rejhogrtehjge
-regrehgtreh
-trehtht
